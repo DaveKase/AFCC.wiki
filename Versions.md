@@ -9,3 +9,9 @@
 # Version 0.0.3
 * AverageFuelConsumptionActivity gets units from database
 * Added static unit fields
+
+# Version 0.0.4
+* Added previous_results table to database
+* Added PreviousResultsProvider, but it doesn't provide anything yet
+* Added PreviousResultsActivity which will show results saved by the user someday
+* Added AboutActivity to show information about the application
