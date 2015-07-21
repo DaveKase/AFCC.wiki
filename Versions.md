@@ -15,3 +15,18 @@
 * Added PreviousResultsProvider, but it doesn't provide anything yet
 * Added PreviousResultsActivity which will show results saved by the user someday
 * Added AboutActivity to show information about the application
+
+# Version 0.0.5
+* Refactored code
+* PreviousResultsActivity shows previous results
+
+# Version 0.0.6
+* Reformatted code
+* Added unit test AverageFuelConsumptionActivityTest
+* Row in previous results list is now delete-able
+
+#Version 0.0.7
+* Calculations in average fuel consumption are done by calculation type selected in settings
+
+#Version 0.0.8
+* App works now from Android 2.3.3 up to 5.1.1
