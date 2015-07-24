@@ -30,3 +30,7 @@
 
 #Version 0.0.8
 * App works now from Android 2.3.3 up to 5.1.1
+
+#Version 0.0.9
+* Some layout modifications for older devices
+* In Settings unit and consumption dropdown data and speed selection depends on distance dropdown selection.
