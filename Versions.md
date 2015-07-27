@@ -34,3 +34,6 @@
 #Version 0.0.9
 * Some layout modifications for older devices
 * In Settings unit and consumption dropdown data and speed selection depends on distance dropdown selection.
+
+#Version 0.0.10
+* Bug fix
