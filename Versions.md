@@ -41,3 +41,8 @@
 
 #Version 0.0.11 (development)
 * Speedometer works
+
+#Version 0.1.0 (RC 1)
+* About shows data about app
+* Some typo fixes
+* End of development
