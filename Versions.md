@@ -1,40 +1,43 @@
-# Version 0.0.1
+# Version 0.0.1 (development)
 * Basic app architecture
 * Added versioning
 
-# Version 0.0.2
+# Version 0.0.2 (development)
 * Added database functionality to save data into local database.
 * Settings are now saved to database
 
-# Version 0.0.3
+# Version 0.0.3 (development)
 * AverageFuelConsumptionActivity gets units from database
 * Added static unit fields
 
-# Version 0.0.4
+# Version 0.0.4 (development)
 * Added previous_results table to database
 * Added PreviousResultsProvider, but it doesn't provide anything yet
 * Added PreviousResultsActivity which will show results saved by the user someday
 * Added AboutActivity to show information about the application
 
-# Version 0.0.5
+# Version 0.0.5 (development)
 * Refactored code
 * PreviousResultsActivity shows previous results
 
-# Version 0.0.6
+# Version 0.0.6 (development)
 * Reformatted code
 * Added unit test AverageFuelConsumptionActivityTest
 * Row in previous results list is now delete-able
 
-#Version 0.0.7
+#Version 0.0.7 (development)
 * Calculations in average fuel consumption are done by calculation type selected in settings
 
-#Version 0.0.8
+#Version 0.0.8 (development)
 * App works now from Android 2.3.3 up to 5.1.1
 
-#Version 0.0.9
+#Version 0.0.9 (development)
 * Some layout modifications for older devices
 * In Settings unit and consumption dropdown data and speed selection depends on distance dropdown selection.
 
-#Version 0.0.10
+#Version 0.0.10 (development)
 * Average speed calculation works
 * Bug fix
+
+#Version 0.0.11 (development)
+* Speedometer works
