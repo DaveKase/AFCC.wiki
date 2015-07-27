@@ -36,4 +36,5 @@
 * In Settings unit and consumption dropdown data and speed selection depends on distance dropdown selection.
 
 #Version 0.0.10
+* Average speed calculation works
 * Bug fix
