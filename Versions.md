@@ -46,3 +46,6 @@
 * About shows data about app
 * Some typo fixes
 * End of development
+
+#Version 0.1.1 (RC 1)
+* Bug fixes
