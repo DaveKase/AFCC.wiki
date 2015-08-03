@@ -49,3 +49,6 @@
 
 #Version 0.1.1 (RC 1)
 * Bug fixes
+
+#Version 0.1.2 (RC 2)
+* Added Google Ads testing
