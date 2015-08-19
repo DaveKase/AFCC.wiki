@@ -52,3 +52,9 @@
 
 #Version 0.1.2 (RC 2)
 * Added Google Ads testing
+
+#Version 0.1.3 (RC 3)
+* Improved ads life-cycle
+
+#Version 0.1.4 (RC 3)
+* Improved average speed calculator so now it takes start and end time from user instead of relying on user to calculate the interval between start and end time
