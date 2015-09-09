@@ -58,3 +58,6 @@
 
 #Version 0.1.4 (RC 3)
 * Improved average speed calculator so now it takes start and end time from user instead of relying on user to calculate the interval between start and end time
+
+#Version 0.1.5 (RC 4)
+* QA Phase 1 Bug fixes
