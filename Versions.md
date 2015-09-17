@@ -61,3 +61,10 @@
 
 #Version 0.1.5 (RC 4)
 * QA Phase 1 Bug fixes
+
+#Version 0.2.0 (RC 5)
+* UI changes
+
+#Version 0.2.1 (RC 6)
+* Translations to Estonian
+* UI changes
