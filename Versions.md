@@ -68,3 +68,6 @@
 #Version 0.2.1 (RC 6)
 * Translations to Estonian
 * UI changes
+
+#Version 0.3.0 (RC 7)
+* QA Phase 2 Bug fixes
