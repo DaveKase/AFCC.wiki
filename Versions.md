@@ -1,10 +1,5 @@
-
-
-
-
-
-
-
+#Version 0.3.1 (RC 8)
+* Code and text improvements
 
 #Version 0.3.0 (RC 7)
 * QA Phase 2 Bug fixes
