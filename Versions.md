@@ -1,3 +1,6 @@
+#Version 0.3.2 (RC 9)
+* Added Google Analytics and Crashlytics to the project
+
 #Version 0.3.1 (RC 8)
 * Code and text improvements
 
