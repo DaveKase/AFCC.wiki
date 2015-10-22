@@ -1,3 +1,7 @@
+#Version 0.4.0 (RC 10)
+* QA Phase 3 bug fixes
+* Some improvements
+
 #Version 0.3.2 (RC 9)
 * Added Google Analytics and Crashlytics to the project
 
