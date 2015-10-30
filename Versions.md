@@ -1,3 +1,6 @@
+#Version 1.0.0
+* Release version
+
 #Version 0.4.0 (RC 10)
 * QA Phase 3 bug fixes
 * Some improvements
