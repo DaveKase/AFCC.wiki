@@ -1,3 +1,7 @@
+#Version 1.0.1 (Development Version)
+* Started with updating Android Studio and other dependancies
+* Started fixing a bug, when device (presumeably) without GPS tries to use the SpedometerActivty, which ofcourse results in crash (there will be more, than hidden catch)
+
 #Version 1.0.0
 * Release version
 
